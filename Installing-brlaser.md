@@ -10,15 +10,15 @@
 | Debian              | Owl-Maintain | https://tracker.debian.org/pkg/brlaser                                                              | 
 | Fedora              | Owl-Maintain | https://src.fedoraproject.org/rpms/printer-driver-brlaser                                           |
 | Gentoo              | Owl-Maintain | https://packages.gentoo.org/packages/net-print/brlaser                                              |
-| Guix                | pdewacht     | https://packages.guix.gnu.org/packages/brlaser                                                      |
+| Guix                | Owl-Maintain | https://packages.guix.gnu.org/packages/brlaser                                                      |
 | OpenMandriva        | Owl-Maintain | https://github.com/OpenMandrivaAssociation/brlaser                                                  |
-| openSUSE            | pdewacht     | https://build.opensuse.org/projects/openSUSE:Leap:15.6/packages/printer-driver-brlaser              |
-| openSUSE Tumbleweed | pdewacht     | https://build.opensuse.org/package/show/openSUSE:Factory/printer-driver-brlaser                     |
-| NixOS               | pdewacht     | https://github.com/NixOS/nixpkgs/blob/master/pkgs/by-name/br/brlaser                                |
+| openSUSE            | Owl-Maintain | https://build.opensuse.org/package/show/Printing/printer-driver-brlaser                             |
+| openSUSE Tumbleweed | Owl-Maintain | https://build.opensuse.org/package/show/openSUSE:Factory/printer-driver-brlaser                     |
+| NixOS               | Owl-Maintain | https://github.com/NixOS/nixpkgs/blob/master/pkgs/by-name/br/brlaser                                |
 | SlackBuilds         | Owl-Maintain | https://slackbuilds.org/repository/15.0/system/brlaser                                              |
 | Solus               | Owl-Maintain | https://github.com/getsolus/packages/tree/main/packages/b/brlaser                                   |
 | Ubuntu              | Owl-Maintain | https://launchpad.net/ubuntu/+source/brlaser                                                        |
-| Void Linux          | pdewacht     | https://github.com/void-linux/void-packages/tree/master/srcpkgs/brother-brlaser                     |
+| Void Linux          | Owl-Maintain | https://github.com/void-linux/void-packages/tree/master/srcpkgs/brother-brlaser                     |
 | FreeBSD             | Owl-Maintain | https://www.freshports.org/print/brlaser                                                            |
 | NetBSD              | Owl-Maintain | https://pkgsrc.se/print/brlaser                                                                     |
 | OpenBSD             | Owl-Maintain | https://openports.pl/path/print/brlaser                                                             |

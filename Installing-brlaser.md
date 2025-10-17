@@ -3,7 +3,7 @@
 
 | Operating System    | Upstream     | Link                                                                                                |
 |---------------------|--------------|-----------------------------------------------------------------------------------------------------|
-| Alpine Linux        | pdewacht     | https://pkgs.alpinelinux.org/package/edge/community/x86_64/brlaser                                  |
+| Alpine Linux        | Owl-Maintain | https://pkgs.alpinelinux.org/package/edge/community/x86_64/brlaser                                  |
 | ALT Linux           | Owl-Maintain | https://packages.altlinux.org/en/sisyphus/binary/printer-driver-brlaser                             |
 | Arch Linux          | Owl-Maintain | https://aur.archlinux.org/packages/brlaser                                                          |
 | Chimera Linux       | Owl-Maintain | https://pkgs.chimera-linux.org/package/current/main/x86_64/brlaser                                  |
@@ -15,7 +15,7 @@
 | openSUSE            | Owl-Maintain | https://build.opensuse.org/package/show/Printing/printer-driver-brlaser                             |
 | openSUSE Tumbleweed | Owl-Maintain | https://build.opensuse.org/package/show/openSUSE:Factory/printer-driver-brlaser                     |
 | NixOS               | Owl-Maintain | https://github.com/NixOS/nixpkgs/blob/master/pkgs/by-name/br/brlaser                                |
-| SlackBuilds         | Owl-Maintain | https://slackbuilds.org/repository/15.0/system/brlaser                                              |
+| SlackBuilds         | Owl-Maintain | https://slackbuilds.org/repository/15.0/system/brlaser/                                             |
 | Solus               | Owl-Maintain | https://github.com/getsolus/packages/tree/main/packages/b/brlaser                                   |
 | Ubuntu              | Owl-Maintain | https://launchpad.net/ubuntu/+source/brlaser                                                        |
 | Void Linux          | Owl-Maintain | https://github.com/void-linux/void-packages/tree/master/srcpkgs/brother-brlaser                     |
